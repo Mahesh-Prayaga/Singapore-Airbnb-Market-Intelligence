@@ -20,11 +20,6 @@ Business Insights
 
 ---
 
-## Dashboard Preview
-
-![Dashboard](screenshots/dashboard.png)
-
----
 
 ## Features
 

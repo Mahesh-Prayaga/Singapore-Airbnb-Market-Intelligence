@@ -1,40 +1,109 @@
-![](screenshots/nyc_airbnb.jpg)
-<br/>
+# Singapore Airbnb Market Intelligence Platform
 
-Exploratory Data Analysis<br/>
-[Tableau](https://public.tableau.com/views/AirbnbListingsNewYorkCity/Home2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) <br/>
-[SQL](https://github.com/s1dewalker/Airbnb-listings-NYC/blob/main/SQLQuery_Airbnb_NewYork.sql) <br/>
-[Python](https://github.com/s1dewalker/Airbnb-listings-NYC/blob/main/Airbnb%20correlation.ipynb) <br/>
+An end-to-end data analytics project focused on understanding Singapore's Airbnb market using Python, SQL, and Tableau. The project analyzes listing prices, availability, host performance, room types, and neighborhood trends to generate actionable business insights through interactive dashboards.
 
-### Viewing the data<br/>
-* Querying in SSMS (SQL Server Management Studio) using self joins, CTEs, procedures, group by to view the data required<br/>
-* Data Cleaning
-* Data Analysis (Q/A)
-* Data Transformation for dashboard visualization<br/>
+---
 
-### Dashboard<br/>
-* Overview: listings, accomodations available, average price($), average rating, and total reviews info per borough<br/>
+## Project Workflow
 
-![](screenshots/Screenshot1.png)
-* Filtering: Giving the options to find the desired location and attaching the links to the website for more details<br/>
+Raw Airbnb Listings
+↓
+Data Cleaning (Python)
+↓
+Exploratory Data Analysis
+↓
+SQL Analysis
+↓
+Interactive Tableau Dashboard
+↓
+Business Insights
 
-![](screenshots/Screenshot2.png)
-* Key Insights: Displaying the insights on the boroughs, room types, prices, reviews, and hosts<br/>
+---
 
-![](screenshots/Screenshot3.png)
-* Superhosts v Non Superhosts: Figuring out the edge of superhosts<br/>
+## Dashboard Preview
 
-![](screenshots/Screenshot4.png)<br/>
+![Dashboard](screenshots/dashboard.png)
 
-### Tech Stack<br/>
-* Excel
-* SQL (SQL Server Management Studio)
-* Tableau
-* Figma
-* Mapbox
-* Python (pandas, seaborn, matplotlib)
+---
 
-<br/><br/>
+## Features
 
-*hope you find it helpful, and encourage you to forward any suggestions for improvements* <br/>
-##### [LinkedIn](https://www.linkedin.com/in/sujay-bhaumik-d12/)
+### Data Exploration
+
+- Cleaned and transformed Airbnb listing data using Python and Pandas.
+- Performed exploratory data analysis to identify pricing trends, room type distributions, and neighborhood characteristics.
+- Generated correlation heatmaps to understand relationships between numerical variables.
+
+### SQL Analysis
+
+- Queried listing data using SQL.
+- Applied GROUP BY, aggregate functions, Common Table Expressions (CTEs), and analytical queries.
+- Generated business metrics for dashboard visualization.
+
+### Interactive Dashboard
+
+The Tableau dashboard provides:
+
+- Total Listings
+- Average Price
+- Average Reviews
+- Availability Analysis
+- Room Type Distribution
+- Neighborhood Comparison
+- Host Performance
+- Geographic Visualization
+
+---
+
+## Tech Stack
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- SQL Server
+- Tableau
+- Excel
+
+---
+
+## Project Structure
+
+Singapore-Airbnb-Market-Intelligence/
+
+├── data/
+│ └── listings.csv
+
+├── notebooks/
+│ └── singapore_airbnb_analysis.ipynb
+
+├── sql/
+│ └── singapore_airbnb_analysis.sql
+
+├── screenshots/
+
+├── README.md
+
+└── requirements.txt
+
+---
+
+## Future Improvements
+
+- Predictive price modeling
+- Revenue estimation
+- Interactive web dashboard
+- Automated ETL pipeline
+- Time-series trend analysis
+
+---
+
+## Dataset
+
+Inside Airbnb - Singapore Listings Dataset
+
+---
+
+## License
+
+This project is intended for educational and portfolio purposes.
